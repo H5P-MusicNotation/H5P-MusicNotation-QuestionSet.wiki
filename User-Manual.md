@@ -40,7 +40,7 @@ Create a list of different question types. By clicking on "Add Question" you can
 # Example
 The Question Set fully supports all functionalities of the incorporated modules. Clicking on the arrow on the bottom right side or on the dotts on the bottom, lets you change between different tasks in this assignment.
 
-![image](https://github.com/H5P-MusicNotation/H5P-MusicNotation-QuestionSet/assets/23347162/65765b65-9bd5-4aa5-8022-539fbd0fe796)
+![image](https://github.com/H5P-MusicNotation/H5P-MusicNotation-QuestionSet/assets/23347162/b75154e4-3b81-4746-9de7-d0cfb68a643d)
 
 
 
